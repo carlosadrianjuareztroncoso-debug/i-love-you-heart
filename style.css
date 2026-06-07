@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: black;
+}
+
+#heart-container {
+  animation: latido 2s infinite;
+  transform-origin: center;
+
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+.love {
+  position: absolute;
+  color: #ff69b4;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  white-space: nowrap;
+
+  transition: opacity 0.3s linear;
+
+  text-shadow:
+    0 0 5px #ff69b4,
+    0 0 10px #ff69b4,
+    0 0 20px #ff69b4,
+    0 0 40px #ff1493,
+    0 0 80px #ff1493,
+    0 0 120px #ff1493;
+}
+
+@keyframes latido {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.04);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
